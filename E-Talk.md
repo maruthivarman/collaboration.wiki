@@ -4,11 +4,14 @@
 ## FrontEnd:
 * Angularjs
 * Css,JavaScript,HTML.
+
 ## BackEnd:
 * Spring
 * Hibernate
+
 ## DataBase:
 * Oracle Express Edition
+
 ## Alumni:
 
 * Alumni has an authority to (Add Blog, Forum, Job Oppertunities) 
