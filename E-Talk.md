@@ -1,5 +1,5 @@
 # Description:
- This Project is about E-commerce Applications(online shopping).
+ This Project is about Collaboration - Chat Applications.
 # Technologies:
 ## FrontEnd:
 * Angularjs
