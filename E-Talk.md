@@ -15,6 +15,7 @@
 ## Alumni:
 
 * Alumni has an authority to (Add Blog, Forum, Job Oppertunities) 
+
 ## Student:
 * Students can view blog , forum , job details and start group chat
 
